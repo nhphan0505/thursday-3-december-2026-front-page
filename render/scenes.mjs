@@ -271,9 +271,9 @@ function markets() {
   b += `<text x="8" y="58" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#6fdc8c">NASDAQ +0.34%</text>`;
   // weekly jobless claims, previous week vs this week
   b += `<text x="129" y="12" font-family="Segoe UI,Arial" font-size="6.5" font-weight="700" fill="#c9d6e8" text-anchor="middle">JOBLESS CLAIMS</text>`;
-  b += rect(108, 20, 18, 36, '#5f7ea8') + rect(132, 24, 18, 32, '#ffd166');
-  b += `<text x="117" y="18" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#c9d6e8" text-anchor="middle">191K</text>`;
-  b += `<text x="141" y="22" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#ffd166" text-anchor="middle">181K</text>`;
+  b += rect(108, 24, 18, 32, '#5f7ea8') + rect(132, 28, 18, 28, '#ffd166');
+  b += `<text x="117" y="22" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#c9d6e8" text-anchor="middle">191K</text>`;
+  b += `<text x="141" y="26" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#ffd166" text-anchor="middle">181K</text>`;
   return svg('card', b);
 }
 
