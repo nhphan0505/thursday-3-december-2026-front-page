@@ -201,5 +201,4 @@ export const EXCLUDED = [
   'Pope condemns West Bank church arson — 2 Dec',
   'UN Lebanon war-crimes report — 1 Dec',
   'Syria reopens Ankara embassy — 2 Dec',
-  'CAF Awards, Hakimi — 2 Dec',
 ];
