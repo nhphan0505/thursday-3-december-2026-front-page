@@ -1,0 +1,5 @@
+out/
+render/out/
+node_modules/
+*.log
+transcripts.tar.gz
