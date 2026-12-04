@@ -73,8 +73,8 @@ function worldMap(px, py, width) {
     <rect x="${px}" y="${py}" width="${width}" height="${height.toFixed(1)}" fill="#dce9f3"/>
     ${grid}
     <path d="M${px} ${eqY.toFixed(1)} H${px + width}" stroke="#a9c1d6" stroke-width="0.8" stroke-dasharray="3 3"/>
-    <path d="${land}" fill="#e9dcc0" stroke="#a89470" stroke-width="0.6" stroke-linejoin="round"/>
-    <path d="${water}" fill="#dce9f3" stroke="#a89470" stroke-width="0.5"/>
+    <path d="${land}" fill="#e6d5b3" stroke="#8f7b58" stroke-width="0.7" stroke-linejoin="round"/>
+    <path d="${water}" fill="#dce9f3" stroke="#8f7b58" stroke-width="0.55"/>
     ${pins}
   </svg>`;
 }
@@ -93,11 +93,11 @@ body { width: 1024px; height: 1024px; overflow: hidden; position: relative; back
 .deck i { font-style: normal; color: #e0b440; padding: 0 3px; }
 .numbers { position: absolute; left: 0; top: 128px; width: 1024px; height: 50px; background: #17305a; display: flex; align-items: stretch; }
 .numbers .lab { width: 118px; flex: none; padding: 9px 0 0 16px; font: 800 11.5px/1.3 'Segoe UI'; letter-spacing: 0.6px; color: #e0b440; white-space: nowrap; }
-.numbers .cell { flex: 1 1 0; min-width: 0; border-left: 1px solid #34507e; padding: 4px 6px 0 9px; }
-.numbers .v { font: 700 21px/1.02 Georgia, serif; color: #fff; }
-.numbers .l { font: 400 10px/1.12 'Segoe UI'; color: #d3deef; margin-top: 1px; }
+.numbers .cell { flex: 1 1 0; min-width: 0; border-left: 1px solid #34507e; padding: 3px 6px 0 9px; }
+.numbers .v { font: 700 20.5px/1 Georgia, serif; color: #fff; }
+.numbers .l { font: 400 10px/1.12 'Segoe UI'; color: #d6e1f2; margin-top: 2px; }
 .lead, .card { position: absolute; background: #fffdf8; border: 1px solid #d9cfbd; border-radius: 4px; overflow: hidden; }
-.lead { top: 184px; width: 328px; height: 236px; }
+.lead { top: 184px; width: 328px; height: 240px; }
 .card { width: 194px; height: 162px; }
 .art { position: relative; line-height: 0; height: 92px; overflow: hidden; }
 .art svg { display: block; width: 100%; height: 100%; }
@@ -106,45 +106,46 @@ body { width: 1024px; height: 1024px; overflow: hidden; position: relative; back
 .card .num { width: 20px; height: 20px; border-radius: 10px; font: 800 11.5px/17.5px 'Segoe UI'; left: 4px; top: 4px; }
 .flag { position: absolute; right: 0; bottom: 0; background: #c8102e; color: #fff; font: 800 11.5px/1 'Segoe UI'; padding: 4px 7px; letter-spacing: 0.4px; }
 .card .flag { font: 800 9.2px/1 'Segoe UI'; padding: 3px 5px; }
-.txt { padding: 6px 10px 0 10px; }
+.txt { padding: 5px 10px 0 10px; }
 .card .txt { padding: 4px 7px 0 7px; }
 .tag { font: 800 9.8px/1.2 'Segoe UI'; letter-spacing: 0.7px; color: #b0102a; }
 .card .tag { font: 800 9px/1.2 'Segoe UI'; letter-spacing: 0.5px; }
-.head { font: 700 19px/1.1 Georgia, serif; color: #111; margin-top: 2px; height: 42px; overflow: hidden; }
+.head { font: 700 18.8px/1.1 Georgia, serif; color: #111; margin-top: 2px; height: 41.8px; overflow: hidden; }
 .card .head { font: 700 15.2px/1.1 Georgia, serif; height: 33.5px; margin-top: 1px; }
-.body { font: 400 11.6px/1.27 'Segoe UI'; color: #2b2b2b; margin-top: 4px; height: 29.5px; overflow: hidden; }
-.card .body { font: 400 11px/12.6px 'Segoe UI'; color: #262626; margin-top: 3px; height: 25.2px; }
-.why { font: 400 11px/1.25 'Segoe UI'; color: #1f1f1f; margin-top: 3px; height: 27.5px; overflow: hidden; }
+.body { font: 400 11.4px/1.24 'Segoe UI'; color: #242424; margin-top: 3px; height: 28.5px; overflow: hidden; }
+.card .body { font: 400 11px/12.6px 'Segoe UI'; color: #242424; margin-top: 3px; height: 25.2px; }
+.why { font: 400 10.8px/1.23 'Segoe UI'; color: #181818; margin-top: 3px; height: 26.8px; overflow: hidden; }
 .why b { color: #b0102a; font-weight: 800; letter-spacing: 0.3px; }
 .foot { position: absolute; left: 10px; right: 10px; bottom: 6px; display: flex; justify-content: space-between; align-items: center; }
 .card .foot { left: 7px; right: 7px; bottom: 5px; }
-.src { font: 700 8.6px 'Segoe UI'; letter-spacing: 0.4px; color: #6b6355; white-space: nowrap; overflow: hidden; text-overflow: clip; }
-.card .src { font: 700 7.8px 'Segoe UI'; letter-spacing: 0.2px; max-width: 118px; }
-.badge { color: #fff; font: 800 8.8px/1 'Segoe UI'; letter-spacing: 0.6px; padding: 3px 6px; border-radius: 8px; }
+.src { flex: 1; min-width: 0; margin-right: 5px; font: 700 8.6px 'Segoe UI'; letter-spacing: 0.4px; color: #564e42; white-space: nowrap; overflow: hidden; text-overflow: clip; }
+.card .src { font: 700 7.8px 'Segoe UI'; letter-spacing: 0.2px; }
+.badge { flex: none; color: #fff; font: 800 8.8px/1 'Segoe UI'; letter-spacing: 0.6px; padding: 3px 6px; border-radius: 8px; }
 .card .badge { font: 800 7.8px/1 'Segoe UI'; padding: 2.5px 5px; letter-spacing: 0.4px; }
-.panel { position: absolute; top: 762px; height: 206px; background: #fffdf8; border: 1px solid #d9cfbd; border-radius: 4px; overflow: hidden; }
-.ph { font: 800 11px 'Segoe UI'; letter-spacing: 1px; color: #b0102a; padding: 4px 10px 0 10px; display: flex; justify-content: space-between; }
-.ph span { color: #6b6355; letter-spacing: 0.4px; }
-.map { position: absolute; left: 0; top: 22px; }
-.maplegend { position: absolute; left: 10px; bottom: 5px; font: 600 8.4px 'Segoe UI'; color: #555; }
+.panel { position: absolute; top: 766px; height: 201px; background: #fffdf8; border: 1px solid #d9cfbd; border-radius: 4px; overflow: hidden; }
+.ph { font: 800 11px 'Segoe UI'; letter-spacing: 1px; color: #b0102a; padding: 5px 10px 2px 10px; display: flex; justify-content: space-between; }
+.ph span { color: #564e42; letter-spacing: 0.4px; }
+.map { position: absolute; left: 0; top: 20px; }
+.maplegend { position: absolute; left: 10px; bottom: 4px; font: 600 8.8px 'Segoe UI'; color: #3d372e; }
 .briefs { padding: 2px 10px 0 10px; }
-.br { height: 10.25px; font: 400 10px/10.25px 'Segoe UI'; color: #1f1f1f; white-space: nowrap; overflow: hidden; }
-.br b { display: inline-block; width: 74px; font: 800 8.8px/10.25px 'Segoe UI'; color: #b0102a; letter-spacing: 0.3px; vertical-align: top; }
-.br i { font-style: normal; font: 700 7.6px/10.25px 'Segoe UI'; color: #8a816f; letter-spacing: 0.3px; margin-left: 4px; }
-.excl { position: absolute; left: 12px; top: 972px; width: 1000px; height: 33px; background: #fbe9e7; border: 1px solid #e6b8b1; border-radius: 4px; padding: 2px 9px; font: 400 9.7px/13.5px 'Segoe UI'; color: #3a2a28; overflow: hidden; }
-.excl b { color: #b0102a; font-weight: 800; letter-spacing: 0.4px; }
-.legend { position: absolute; left: 12px; top: 1008px; width: 1000px; font: 400 8.8px 'Segoe UI'; color: #5b5346; white-space: nowrap; }
+.br { display: flex; align-items: baseline; height: 12.45px; line-height: 12.45px; white-space: nowrap; overflow: hidden; }
+.br b { flex: none; width: 76px; font: 800 9.5px/12.45px 'Segoe UI'; color: #a40d24; letter-spacing: 0.3px; }
+.br em { font-style: normal; flex: 1; min-width: 0; overflow: hidden; font: 500 11.1px/12.45px 'Segoe UI'; color: #111111; }
+.br i { flex: none; font-style: normal; font: 700 8.2px/12.45px 'Segoe UI'; color: #4e463a; letter-spacing: 0.3px; margin-left: 6px; }
+.excl { position: absolute; left: 12px; top: 972px; width: 1000px; height: 33px; background: #fbe9e7; border: 1px solid #dfa39b; border-radius: 4px; padding: 2px 9px; font: 400 9.8px/13.5px 'Segoe UI'; color: #2b1d1b; overflow: hidden; }
+.excl b { color: #a40d24; font-weight: 800; letter-spacing: 0.4px; }
+.legend { position: absolute; left: 12px; top: 1008px; width: 1000px; font: 400 8.8px 'Segoe UI'; color: #4a4338; white-space: nowrap; }
 .legend b { font-weight: 800; }
 `;
 
 export function renderPage() {
   const leads = LEADS.map((s, i) => leadCard(s, 12 + i * 336)).join('');
   const xs = [12, 213.5, 415, 616.5, 818];
-  const row2 = CARDS.slice(0, 5).map((s, i) => card(s, xs[i], 426)).join('');
-  const row3 = CARDS.slice(5, 10).map((s, i) => card(s, xs[i], 594)).join('');
+  const row2 = CARDS.slice(0, 5).map((s, i) => card(s, xs[i], 430)).join('');
+  const row3 = CARDS.slice(5, 10).map((s, i) => card(s, xs[i], 598)).join('');
   const nums = NUMBERS.map((n) => `<div class="cell"><div class="v">${esc(n.value)}</div><div class="l">${esc(n.label)}</div></div>`).join('');
   const deck = META.deck.split(' · ').map(esc).join('<i>·</i>');
-  const briefs = BRIEFS.map((b) => `<div class="br"><b>${esc(b.place)}</b>${esc(b.text)}<i>${esc(b.src)}</i></div>`).join('');
+  const briefs = BRIEFS.map((b) => `<div class="br"><b>${esc(b.place)}</b><em>${esc(b.text)}</em><i>${esc(b.src)}</i></div>`).join('');
   const legend = ['<b style="color:#0f1e36">OFFICIAL</b> government or agency record', '<b style="color:#1d7a46">CONFIRMED</b> 2+ independent outlets', '<b style="color:#2a62b8">REPORTED</b> one outlet or early count', '<b style="color:#c25e00">CLAIM</b> one side, unverified', '<b style="color:#6a3fb5">TIMED</b> scheduled, happened as set'].join(' · ');
   return `<!doctype html><html><head><meta charset="utf-8"><style>${CSS}</style></head><body>
   <div class="mast">
@@ -157,11 +158,11 @@ export function renderPage() {
   ${leads}${row2}${row3}
   <div class="panel" style="left:12px;width:452px">
     <div class="ph">WHERE IT HAPPENED<span>PINS = STORY NUMBERS · 3 IS GLOBAL</span></div>
-    ${worldMap(8, 0, 436)}
+    ${worldMap(10, 0, 432)}
     <div class="maplegend">Every story happened or was first reported on Thu 3 Dec 2026, in some time zone.</div>
   </div>
   <div class="panel" style="left:472px;width:540px">
-    <div class="ph">ALSO ON THURSDAY 3 DECEMBER<span>18 MORE · 31 IN ALL</span></div>
+    <div class="ph">ALSO ON THURSDAY 3 DECEMBER<span>14 MORE · 27 IN ALL</span></div>
     <div class="briefs">${briefs}</div>
   </div>
   <div class="excl"><b>DATE CHECK — EXCLUDED (NOT 3 DECEMBER):</b> ${EXCLUDED.map(esc).join(' · ')}</div>

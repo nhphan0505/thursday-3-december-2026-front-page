@@ -123,15 +123,15 @@ function india() {
   b += `<path d="M0 50 H160 V66 H0Z" fill="#cbbfa8"/>`;
   // circular colonnaded parliament
   b += `<ellipse cx="62" cy="50" rx="52" ry="7" fill="#b9a688"/>`;
-  b += rect(12, 30, 100, 20, '#e8d7b9') + rect(12, 27, 100, 4, '#c9b28c');
-  for (let x = 15; x < 110; x += 6.5) b += rect(x, 31, 3, 18, '#f7ecd8');
-  b += `<path d="M44 27 Q62 12 80 27Z" fill="#d8c3a0"/>`;
-  b += rect(61.2, 4, 1.4, 12, '#555');
-  b += rect(62.6, 4, 14, 3, '#ff9933') + rect(62.6, 7, 14, 3, '#ffffff') + rect(62.6, 10, 14, 3, '#138808') + `<circle cx="69.6" cy="8.5" r="1.2" fill="#000080"/>`;
+  b += rect(12, 32, 100, 18, '#e8d7b9') + rect(12, 29, 100, 4, '#c9b28c');
+  for (let x = 15; x < 110; x += 6.5) b += rect(x, 33, 3, 16, '#f7ecd8');
+  b += `<path d="M44 29 Q62 16 80 29Z" fill="#d8c3a0"/>`;
+  b += rect(61.2, 9, 1.4, 11, '#555');
+  b += rect(62.6, 9, 14, 3, '#ff9933') + rect(62.6, 12, 14, 3, '#ffffff') + rect(62.6, 15, 14, 3, '#138808') + `<circle cx="69.6" cy="13.5" r="1.2" fill="#000080"/>`;
   // vote bars
-  b += rect(122, 50 - 38, 12, 38, '#138808') + rect(140, 50 - 14, 12, 14, '#c8102e');
-  b += `<text x="128" y="10" font-family="Segoe UI,Arial" font-weight="700" font-size="8" fill="#138808" text-anchor="middle">177</text>`;
-  b += `<text x="146" y="33" font-family="Segoe UI,Arial" font-weight="700" font-size="8" fill="#c8102e" text-anchor="middle">65</text>`;
+  b += rect(122, 50 - 29, 12, 29, '#138808') + rect(140, 50 - 11, 12, 11, '#c8102e');
+  b += `<text x="128" y="18.5" font-family="Segoe UI,Arial" font-weight="700" font-size="8" fill="#138808" text-anchor="middle">177</text>`;
+  b += `<text x="146" y="36.5" font-family="Segoe UI,Arial" font-weight="700" font-size="8" fill="#c8102e" text-anchor="middle">65</text>`;
   return svg('card', b);
 }
 
@@ -140,24 +140,24 @@ function ethiopia() {
   b += rect(0, 0, 160, 66, '#ffffff', 'opacity="0.55"');
   // two seats -> one
   const chair = (x, y, s, fill) => `<g transform="translate(${x} ${y}) scale(${s})"><rect x="0" y="0" width="16" height="18" rx="2" fill="${fill}"/><rect x="-2" y="16" width="20" height="6" rx="2" fill="${fill}"/><rect x="0" y="22" width="2.5" height="8" fill="${fill}"/><rect x="13.5" y="22" width="2.5" height="8" fill="${fill}"/></g>`;
-  b += chair(12, 10, 0.8, '#3b4a5a') + chair(12, 38, 0.8, '#3b4a5a');
-  b += `<text x="34" y="22" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#222">PM</text><text x="34" y="50" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#222">PRES.</text>`;
-  b += `<path d="M58 20 Q72 33 86 33 M58 48 Q72 33 86 33" stroke="#222" stroke-width="2" fill="none"/><polygon points="86,28 95,33 86,38" fill="#222"/>`;
-  b += chair(102, 8, 1.55, '#0f1e36');
-  b += `<circle cx="114.4" cy="20" r="6" fill="#0f47af"/><polygon points="114.4,15.4 115.6,19 119.3,19 116.3,21.1 117.4,24.6 114.4,22.5 111.4,24.6 112.5,21.1 109.5,19 113.2,19" fill="#fcdd09"/>`;
+  b += chair(12, 10, 0.74, '#3b4a5a') + chair(12, 35, 0.74, '#3b4a5a');
+  b += `<text x="33" y="21" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#222">PM</text><text x="33" y="46" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#222">PRES.</text>`;
+  b += `<path d="M58 19 Q72 32 86 32 M58 45 Q72 32 86 32" stroke="#222" stroke-width="2" fill="none"/><polygon points="86,27 95,32 86,37" fill="#222"/>`;
+  b += chair(102, 9, 1.42, '#0f1e36');
+  b += `<circle cx="113.4" cy="20" r="5.6" fill="#0f47af"/><polygon points="113.4,15.6 114.5,19 118,19 115.2,21 116.2,24.3 113.4,22.3 110.6,24.3 111.6,21 108.8,19 112.3,19" fill="#fcdd09"/>`;
   return svg('card', b);
 }
 
 function clipper() {
   let b = rect(0, 0, 160, 66, '#0b1530');
-  for (const [x, y] of [[8, 8], [30, 50], [52, 14], [96, 6], [146, 52], [126, 20], [70, 58], [150, 10]]) b += `<circle cx="${x}" cy="${y}" r="0.9" fill="#fff"/>`;
-  b += `<circle cx="44" cy="40" r="24" fill="#2f6db3"/>`;
-  b += `<path d="M40 22 C46 22 50 26 49 31 C52 34 54 38 52 43 C50 49 46 54 43 59 C41 54 40 50 37 46 C35 41 33 38 35 33 C34 28 36 24 40 22Z" fill="#7fb069"/>`;
-  b += `<path d="M44 16 C 80 6 104 10 104 32 C 104 52 128 56 156 50" stroke="#ffd166" stroke-width="1.4" fill="none" stroke-dasharray="3 2.5"/>`;
-  b += `<path d="M12 62 C 16 30 28 18 44 16" stroke="#ffd166" stroke-width="1.4" fill="none" stroke-dasharray="3 2.5"/>`;
+  for (const [x, y] of [[8, 10], [30, 50], [52, 14], [96, 10], [146, 52], [126, 20], [70, 56], [150, 12]]) b += `<circle cx="${x}" cy="${y}" r="0.9" fill="#fff"/>`;
+  b += `<circle cx="44" cy="40" r="22" fill="#2f6db3"/>`;
+  b += `<path d="M40 23 C46 23 50 27 49 31 C52 34 54 38 52 43 C50 48 46 53 43 57 C41 53 40 49 37 45 C35 41 33 38 35 33 C34 28 36 25 40 23Z" fill="#7fb069"/>`;
+  b += `<path d="M44 18 C 80 8 104 12 104 31 C 104 49 128 52 156 47" stroke="#ffd166" stroke-width="1.4" fill="none" stroke-dasharray="3 2.5"/>`;
+  b += `<path d="M12 58 C 16 30 28 20 44 18" stroke="#ffd166" stroke-width="1.4" fill="none" stroke-dasharray="3 2.5"/>`;
   // spacecraft
   b += `<g transform="translate(98 26) rotate(-18)"><rect x="-26" y="-3" width="22" height="6" fill="#4f7bd1" stroke="#cfd8e6" stroke-width="0.6"/><rect x="6" y="-3" width="22" height="6" fill="#4f7bd1" stroke="#cfd8e6" stroke-width="0.6"/><rect x="-4" y="-5" width="10" height="10" fill="#e6e9ef"/><circle cx="1" cy="-7" r="3" fill="#fff"/></g>`;
-  b += `<text x="156" y="44" font-family="Segoe UI,Arial" font-size="7" font-weight="700" fill="#ffd166" text-anchor="end">→ JUPITER 2030</text>`;
+  b += `<text x="155" y="40" font-family="Segoe UI,Arial" font-size="6.8" font-weight="700" fill="#ffd166" text-anchor="end">→ JUPITER 2030</text>`;
   return svg('card', b);
 }
 
@@ -211,13 +211,13 @@ function umbrella() {
 }
 
 function flight() {
-  let b = rect(0, 0, 160, 66, '#cfe4f3') + rect(0, 40, 160, 26, '#5e9cc6');
-  b += `<path d="M0 40 Q20 36 34 40Z" fill="#c9b27c"/><path d="M126 40 Q142 34 160 38 V40Z" fill="#7fae6a"/>`;
-  b += `<path d="M18 40 Q80 -8 142 38" stroke="#1d3557" stroke-width="1.4" fill="none" stroke-dasharray="4 3"/>`;
-  b += `<g transform="translate(96 16) rotate(22)"><path d="M-12 0 L12 0 L15 -1.5 L12 -3 L-12 -1.6Z" fill="#1d3557"/><path d="M-2 -1 L-8 -10 L-4 -10 L5 -1Z" fill="#1d3557"/><path d="M-2 0 L-8 9 L-4 9 L5 0Z" fill="#1d3557"/><path d="M-12 -1 L-15 -6 L-12 -6 L-8 -1Z" fill="#1d3557"/></g>`;
-  b += `<text x="10" y="51" font-family="Segoe UI,Arial" font-weight="700" font-size="8.5" fill="#fff">MADRID</text>`;
-  b += `<text x="152" y="49" font-family="Segoe UI,Arial" font-weight="700" font-size="8.5" fill="#fff" text-anchor="end">CARACAS</text>`;
-  b += rect(130, 10, 24, 5, '#ffcc00') + rect(130, 15, 24, 5, '#00247d') + rect(130, 20, 24, 5, '#cf142b');
+  let b = rect(0, 0, 160, 66, '#cfe4f3') + rect(0, 42, 160, 24, '#5e9cc6');
+  b += `<path d="M0 42 Q20 37 36 42Z" fill="#c9b27c"/><path d="M116 42 Q138 36 160 39 V42Z" fill="#7fae6a"/>`;
+  b += `<path d="M22 40 Q72 2 118 40" stroke="#1d3557" stroke-width="1.4" fill="none" stroke-dasharray="4 3"/>`;
+  b += `<g transform="translate(80 18) rotate(16)"><path d="M-12 0 L12 0 L15 -1.5 L12 -3 L-12 -1.6Z" fill="#1d3557"/><path d="M-2 -1 L-8 -10 L-4 -10 L5 -1Z" fill="#1d3557"/><path d="M-2 0 L-8 9 L-4 9 L5 0Z" fill="#1d3557"/><path d="M-12 -1 L-15 -6 L-12 -6 L-8 -1Z" fill="#1d3557"/></g>`;
+  b += `<text x="8" y="53" font-family="Segoe UI,Arial" font-weight="700" font-size="8" fill="#fff">MADRID</text>`;
+  b += `<text x="155" y="33" font-family="Segoe UI,Arial" font-weight="700" font-size="7.5" fill="#1d3557" text-anchor="end">CARACAS</text>`;
+  b += rect(132, 10, 22, 4.5, '#ffcc00') + rect(132, 14.5, 22, 4.5, '#00247d') + rect(132, 19, 22, 4.5, '#cf142b');
   return svg('card', b);
 }
 
@@ -264,16 +264,16 @@ function haiti() {
 
 function markets() {
   let b = rect(0, 0, 160, 66, '#101c2e');
-  for (let y = 10; y < 50; y += 10) b += `<path d="M6 ${y} H92" stroke="#24344d" stroke-width="0.8"/>`;
-  b += `<path d="M6 26 L18 22 L30 24 L42 18 L54 20 L66 16 L76 22 L86 26 L92 28" stroke="#ff5a5f" stroke-width="1.8" fill="none"/>`;
-  b += `<text x="8" y="40" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#ff8a8e">DOW −0.20%</text>`;
-  b += `<text x="8" y="49" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#6fdc8c">S&amp;P +0.06%</text>`;
-  b += `<text x="8" y="58" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#6fdc8c">NASDAQ +0.34%</text>`;
+  for (let y = 12; y < 44; y += 9) b += `<path d="M6 ${y} H92" stroke="#24344d" stroke-width="0.8"/>`;
+  b += `<path d="M6 25 L18 21 L30 23 L42 17 L54 19 L66 15 L76 21 L86 25 L92 27" stroke="#ff5a5f" stroke-width="1.8" fill="none"/>`;
+  b += `<text x="8" y="38" font-family="Segoe UI,Arial" font-size="7.2" font-weight="700" fill="#ff8a8e">DOW −0.20%</text>`;
+  b += `<text x="8" y="46.5" font-family="Segoe UI,Arial" font-size="7.2" font-weight="700" fill="#6fdc8c">S&amp;P +0.06%</text>`;
+  b += `<text x="8" y="55" font-family="Segoe UI,Arial" font-size="7.2" font-weight="700" fill="#6fdc8c">NASDAQ +0.34%</text>`;
   // weekly jobless claims, previous week vs this week
-  b += `<text x="129" y="12" font-family="Segoe UI,Arial" font-size="6.5" font-weight="700" fill="#c9d6e8" text-anchor="middle">JOBLESS CLAIMS</text>`;
-  b += rect(108, 24, 18, 32, '#5f7ea8') + rect(132, 28, 18, 28, '#ffd166');
-  b += `<text x="117" y="22" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#c9d6e8" text-anchor="middle">191K</text>`;
-  b += `<text x="141" y="26" font-family="Segoe UI,Arial" font-size="7.5" font-weight="700" fill="#ffd166" text-anchor="middle">181K</text>`;
+  b += `<text x="129" y="15" font-family="Segoe UI,Arial" font-size="6.3" font-weight="700" fill="#c9d6e8" text-anchor="middle">JOBLESS CLAIMS</text>`;
+  b += rect(108, 26, 18, 29, '#5f7ea8') + rect(132, 30, 18, 25, '#ffd166');
+  b += `<text x="117" y="24" font-family="Segoe UI,Arial" font-size="7.2" font-weight="700" fill="#c9d6e8" text-anchor="middle">191K</text>`;
+  b += `<text x="141" y="28" font-family="Segoe UI,Arial" font-size="7.2" font-weight="700" fill="#ffd166" text-anchor="middle">181K</text>`;
   return svg('card', b);
 }
 

@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/news-image-20261203/nhphan0505/thursday-3-december-2026-front-page/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 [![reward](https://make.fun/badge/news-image-20261203/nhphan0505/thursday-3-december-2026-front-page/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-The world's news of **Thursday 3 December 2026** on one 1024×1024 broadsheet page: 15 illustrated,
+The world's news of **Thursday 3 December 2026** on one 1024×1024 broadsheet page: 13 illustrated,
 numbered story cards (Kyiv struck for a third day, Kim Jong Un ending his China state visit, November
-2026 topping 2 °C in Copernicus records, India's women's-seats amendment, Ethiopia's switch to an
-executive presidency, Europa Clipper's Earth flyby and more), a pinned world map, 17 one-line briefs
-and a date-check strip naming the late-November / 1–2 December stories deliberately left out.
+2026 topping 2 °C in Copernicus records, India's 850-seat Lok Sabha vote, Ethiopia's switch to
+presidential rule, Europa Clipper's Earth flyby and more), a pinned world map, 14 one-line briefs
+and a date-check strip naming the 1–2 December stories deliberately left out.
 Every scene is flat vector SVG drawn in code; no raster art.
 
 ![Thursday 3 December 2026](assets/entry.png)
@@ -27,7 +27,7 @@ clock, so every run writes identical bytes.
 
 | File | Role |
 | --- | --- |
-| `render/stories.mjs` | All 32 stories, sources and verification labels, plus the excluded list |
+| `render/stories.mjs` | All 27 stories, sources and verification labels, plus the excluded list |
 | `render/scenes.mjs` | One hand-written SVG illustration per story card |
 | `render/map.mjs` | Hand-traced world coastlines (lon/lat) and an equirectangular projection |
 | `render/page.mjs` | The 1024×1024 HTML/CSS layout |
